@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Anand2027Gupta/Leet_code/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Anand2027Gupta/Leet_code/tree/master/0647-palindromic-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Anand2027Gupta/Leet_code/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anand2027Gupta/Leet_code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Anand2027Gupta/Leet_code/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anand2027Gupta/Leet_code/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anand2027Gupta/Leet_code/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Anand2027Gupta/Leet_code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Anand2027Gupta/Leet_code/tree/master/0485-max-consecutive-ones) |
 | [0835-image-overlap](https://github.com/Anand2027Gupta/Leet_code/tree/master/0835-image-overlap) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anand2027Gupta/Leet_code/tree/master/0992-subarrays-with-k-different-integers) |
@@ -318,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anand2027Gupta/Leet_code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/2089-find-target-indices-after-sorting-array) |
