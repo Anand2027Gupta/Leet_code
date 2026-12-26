@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anand2027Gupta/Leet_code/tree/master/0076-minimum-window-substring) |
 | [0205-isomorphic-strings](https://github.com/Anand2027Gupta/Leet_code/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anand2027Gupta/Leet_code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Anand2027Gupta/Leet_code/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0387-first-unique-character-in-a-string) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anand2027Gupta/Leet_code/tree/master/0242-valid-anagram) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Anand2027Gupta/Leet_code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Anand2027Gupta/Leet_code/tree/master/0485-max-consecutive-ones) |
 | [0835-image-overlap](https://github.com/Anand2027Gupta/Leet_code/tree/master/0835-image-overlap) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anand2027Gupta/Leet_code/tree/master/0992-subarrays-with-k-different-integers) |
