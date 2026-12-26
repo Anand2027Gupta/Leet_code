@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anand2027Gupta/Leet_code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anand2027Gupta/Leet_code/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/Anand2027Gupta/Leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/Anand2027Gupta/Leet_code/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Anand2027Gupta/Leet_code/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Anand2027Gupta/Leet_code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Anand2027Gupta/Leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
@@ -440,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Anand2027Gupta/Leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [1254-number-of-closed-islands](https://github.com/Anand2027Gupta/Leet_code/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Anand2027Gupta/Leet_code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Anand2027Gupta/Leet_code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
