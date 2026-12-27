@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Anand2027Gupta/Leet_code/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0454-4sum-ii](https://github.com/Anand2027Gupta/Leet_code/tree/master/0454-4sum-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/Anand2027Gupta/Leet_code/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Anand2027Gupta/Leet_code/tree/master/0567-permutation-in-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anand2027Gupta/Leet_code/tree/master/0992-subarrays-with-k-different-integers) |
 | [1386-cinema-seat-allocation](https://github.com/Anand2027Gupta/Leet_code/tree/master/1386-cinema-seat-allocation) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anand2027Gupta/Leet_code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0454-4sum-ii](https://github.com/Anand2027Gupta/Leet_code/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/Anand2027Gupta/Leet_code/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/Anand2027Gupta/Leet_code/tree/master/0560-subarray-sum-equals-k) |
 | [0835-image-overlap](https://github.com/Anand2027Gupta/Leet_code/tree/master/0835-image-overlap) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anand2027Gupta/Leet_code/tree/master/0992-subarrays-with-k-different-integers) |
 | [1254-number-of-closed-islands](https://github.com/Anand2027Gupta/Leet_code/tree/master/1254-number-of-closed-islands) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/Anand2027Gupta/Leet_code/tree/master/0560-subarray-sum-equals-k) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Anand2027Gupta/Leet_code/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anand2027Gupta/Leet_code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Anand2027Gupta/Leet_code/tree/master/1872-stone-game-viii) |
