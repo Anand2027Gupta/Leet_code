@@ -353,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Anand2027Gupta/Leet_code/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Anand2027Gupta/Leet_code/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anand2027Gupta/Leet_code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Anand2027Gupta/Leet_code/tree/master/0704-binary-search) |
@@ -507,4 +508,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0523-continuous-subarray-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Anand2027Gupta/Leet_code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
