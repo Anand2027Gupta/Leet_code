@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Anand2027Gupta/Leet_code/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Anand2027Gupta/Leet_code/tree/master/0128-longest-consecutive-sequence) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Anand2027Gupta/Leet_code/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Anand2027Gupta/Leet_code/tree/master/0238-product-of-array-except-self) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Anand2027Gupta/Leet_code/tree/master/0035-search-insert-position) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/Anand2027Gupta/Leet_code/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Anand2027Gupta/Leet_code/tree/master/0349-intersection-of-two-arrays) |
