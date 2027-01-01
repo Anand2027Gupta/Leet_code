@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Anand2027Gupta/Leet_code/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/Anand2027Gupta/Leet_code/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/Anand2027Gupta/Leet_code/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/Anand2027Gupta/Leet_code/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anand2027Gupta/Leet_code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Anand2027Gupta/Leet_code/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anand2027Gupta/Leet_code/tree/master/0209-minimum-size-subarray-sum) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Anand2027Gupta/Leet_code/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Anand2027Gupta/Leet_code/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Anand2027Gupta/Leet_code/tree/master/0115-distinct-subsequences) |
+| [0152-maximum-product-subarray](https://github.com/Anand2027Gupta/Leet_code/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/Anand2027Gupta/Leet_code/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Anand2027Gupta/Leet_code/tree/master/0918-maximum-sum-circular-subarray) |
 | [0940-distinct-subsequences-ii](https://github.com/Anand2027Gupta/Leet_code/tree/master/0940-distinct-subsequences-ii) |
